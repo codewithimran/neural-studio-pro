@@ -1,0 +1,7 @@
+{
+  "name": "Neural TTS Studio",
+  "description": "A professional text-to-speech application featuring high-fidelity neural voices, real-time synthesis, and audio export capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
